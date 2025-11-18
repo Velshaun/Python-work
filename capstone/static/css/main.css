@@ -1,0 +1,26 @@
+.input{
+    display: block;
+}
+
+label{
+    display: block !important;
+    margin-top: 8px;
+}
+
+form{
+    margin: 1em;
+    justify-content: center;
+}
+
+#signup_form>p>span{
+    display: block;
+    padding-top: 6px;
+}
+
+#signup_form>ul>li{
+    text-decoration: none;
+}
+
+a{
+    color: white;
+}

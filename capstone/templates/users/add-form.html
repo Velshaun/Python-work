@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<form action="{% url 'planner:save_workout' name=workout %}" method="POST">
+    {% csrf_token %}
+    <h3 class="card-title text-decoration-underline">{{workout}}</h3> <br> {{description}}
+    {{form}}
+    <button class="btn btn-primary mt-3" type="submit">Add</button>
+</form>
+{% endblock content %}
